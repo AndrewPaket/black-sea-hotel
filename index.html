@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Black Sea Hotel | Boutique Hotel Portfolio Demo</title>
+
+    <meta name="description" content="A boutique hotel website concept inspired by Batumi, Georgia, with a photo gallery and an interactive booking demo.">
+
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#111e2b">
+
+    <meta property="og:title" content="Black Sea Hotel | Portfolio Demo">
+    <meta property="og:description" content="Explore a boutique hotel website concept with an interactive booking demo.">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+</head>
+<body>
+
+   <a class="skip-link" href="#main-content">Skip to content</a>
+   <nav class="navigation" aria-label="Main navigation">
+    <div class="logo">BLACK SEA</div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header class="header" id="home" tabindex="-1">
+        <h1>Black Sea Boutique Hotel</h1>
+        <p>Welcome to Batumi</p>
+        <a href="#contact" class="book-button">Book a room</a>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+        <section class="about" id="about">
+            <h2>About our hotel</h2>
+            <p>
+                A cozy boutique hotel in the heart of Batumi,
+                where comfort meets the Black Sea.
+            </p>
+        </section>
+
+        <section class="rooms" id="rooms">
+
+    <h2>Our Rooms</h2>
+    <p class="rooms-intro">Choose your perfect stay in Batumi</p>
+
+    <div class="room-container">
+
+        <div class="room-card">
+            <img src="assets/classic-room-640.webp" loading="lazy" decoding="async" alt="Standard Room">
+            <h3>Standard Room</h3>
+            <p>Comfortable room for a relaxing stay.</p>
+            <span>$65 / night</span>
+        </div>
+
+        <div class="room-card">
+            <img src="assets/deluxe-room-640.webp" loading="lazy" decoding="async" alt="Deluxe Room">
+            <h3>Deluxe Room</h3>
+            <p>Elegant interior and extra comfort.</p>
+            <span>$95 / night</span>
+        </div>
+
+        <div class="room-card">
+            <img src="assets/classic-room-640.webp" loading="lazy" decoding="async" alt="">
+            <h3>Luxury Suite</h3>
+            <p>Spacious room for an unforgettable stay.</p>
+            <span>$140 / night</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="gallery" id="gallery">
+    <h2>Hotel Gallery</h2>
+    <p>Explore the spaces that inspired this hotel concept.</p>
+
+    <div class="gallery-grid">
+        <a href="assets/resort-pool-1280.webp">
+            <img src="assets/resort-pool-640.webp" loading="lazy" decoding="async" alt="Hotel pool">
+        </a>
+        <a href="assets/resort-exterior-1280.webp">
+            <img src="assets/resort-exterior-640.webp" loading="lazy" decoding="async" alt="Hotel exterior">
+        </a>
+        <a href="assets/classic-room-1280.webp">
+            <img src="assets/classic-room-640.webp" loading="lazy" decoding="async" alt="Hotel interior">
+        </a>
+    </div>
+</section>
+       <section class="contact" id="contact">
+
+    <h2>Book Your Stay</h2>
+
+    <p class="booking-description" id="booking-description">
+        Preview a stay in Batumi. This portfolio demo does not create real reservations.
+    </p>
+
+    <form class="booking-form" aria-describedby="booking-description">
+
+        <div class="form-group">
+            <label for="checkin">Check-in</label>
+            <input type="date" id="checkin" required>
+        </div>
+
+        <div class="form-group">
+            <label for="checkout">Check-out</label>
+            <input type="date" id="checkout" required>
+        </div>
+
+        <div class="form-group">
+            <label for="guests">Guests</label>
+            <select id="guests">
+                <option value="1">1 Guest</option>
+                <option value="2" selected>2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+            </select>
+        </div>
+<div class="form-group">
+    <label for="room">Room type</label>
+    <select id="room">
+        <option value="65">Standard Room — $65</option>
+        <option value="95">Deluxe Room — $95</option>
+        <option value="140">Luxury Suite — $140</option>
+    </select>
+</div>
+        <button type="submit" class="booking-button" disabled>
+            Calculate Demo Price
+        </button>
+
+    </form>
+    <noscript><p>Enable JavaScript to use the booking demo.</p></noscript>
+    <div id="booking-result" aria-live="polite"></div>
+
+    <div class="contact-info">
+        <p>Batumi, Georgia</p>
+    </div>
+
+</section>
+
+    </main>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>Black Sea Hotel</h2>
+            <p>Your perfect escape on the Black Sea coast.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Location</h3>
+            <p>Batumi, Georgia</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Black Sea Hotel · Portfolio demo</p>
+    </div>
+</footer>
+
+<button type="button" id="backToTop" aria-label="Back to top">
+    <span aria-hidden="true">↑</span>
+</button>
+
+<dialog class="lightbox" id="lightbox" aria-label="Gallery photo">
+    <button type="button" class="lightbox-close" aria-label="Close photo" autofocus>×</button>
+    <p class="lightbox-error" role="status" hidden>Could not load this photo.</p>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
